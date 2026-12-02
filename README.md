@@ -1,85 +1,147 @@
-## Hi, I'm Sumit 👋
 
-I'm a Full-Stack Developer with 9 years of experience building and maintaining web applications using **React, Next.js, Node.js, Express.js, JavaScript, and TypeScript**.
+<div align="left">
 
-I work across the full development lifecycle — from building responsive frontend interfaces to developing backend APIs, authentication, dashboards, third-party integrations, and production-ready application features.
+# Hi, I'm Sumit 👋
 
-Most of my work has been around **SaaS products, business applications, e-commerce platforms, admin dashboards, and custom web applications**. I also work with **AI and LLM integrations**, adding practical AI-powered features and workflows to modern web applications.
+### Full-Stack Developer | React | Next.js | Node.js | AI
 
-I enjoy working on real product problems: building new applications, improving existing codebases, debugging complex issues, and turning business requirements into maintainable software.
+<p>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
 
-## Tech Stack
+**9 Years Industry Experience**
 
-**Frontend**
+</div>
+
+<hr>
+
+## 👨‍💻 About Me
+
+Hi, I’m Sumit.
+
+I am a Full-Stack Developer with 9 years industry experience and have built and managed applications using React, Next.js, Node.js, Express.js, JavaScript and TypeScript.
+
+I am able to build applications including front-end, back-end, authentication and dashboards.
+
+Generally I build SaaS and business applications, e-commerce and admin dashboards. In addition, I introduce and add value by integrating AI and LLM into modern web applications.
+
+I enjoy problem solving and so am involved in building and improving applications. I am also very keen on investigating and solving technical problems and converting business requirements into good quality software.
+
+<hr>
+
+## 🛠️ Technology Stack
+
+### Front-end
+
 - React.js
 - Next.js
+- __
 - JavaScript (ES6+)
 - TypeScript
 - HTML5
 - CSS3
 
-**Backend**
+### Back-end
+
 - Node.js
 - Express.js
 - REST APIs
-- Authentication & Authorization
-- Third-Party API Integrations
+- Authentication & Authorisation
+- APIs
 
-**Databases**
+### Database
+
 - MongoDB
 - MySQL
 - PostgreSQL
 
-**Tools & Workflow**
+### Tooling
+
 - Git
 - GitHub
 - Postman
 - npm
-- Agile Development
+- Agile
 
-**AI Integration**
-- LLM API Integration
-- AI-Powered Features
-- Conversational Interfaces
-- AI-Assisted Workflows
+### Artificial Intelligence
 
-## What I Work On
+- LLM API
+- AI Functionality
+- Chat
+- AI Assisted Services
 
-- 🧩 **Full-Stack Web Applications** — Building complete applications from responsive frontend interfaces to backend APIs and business logic.
+<hr>
 
-- ⚡ **React & Next.js Development** — Developing modern, performant interfaces, dashboards, portals, and application features.
+## 💼 What I Work On
 
-- 🛠️ **Node.js Backend Development** — Building REST APIs, authentication, integrations, and server-side functionality with Node.js and Express.js.
+### Full-Stack Applications
 
-- 📊 **SaaS & Admin Dashboards** — Creating data-driven dashboards, user management systems, role-based workflows, and business applications.
+I build full-Stack Applications comprising of front-end, back-end and application logic.
 
-- 🔌 **API & Third-Party Integrations** — Connecting applications with external services, APIs, payment systems, and existing backend infrastructure.
+### React and Next.js
 
-- 🤖 **AI Integration** — Adding LLM-powered features, conversational experiences, content workflows, and practical AI capabilities to web applications.
+I use React and Next.js to build modern, high-performing applications, dashboards and portals.
 
-- 🔧 **Existing Application Development** — Debugging issues, improving performance, adding features, and working within established codebases.
+### Node.js
 
-## Featured Projects
+With Node.js and Express.js I build REST APIs, authentication and back-end applications.
 
-### Full-Stack SaaS Dashboard
-A production-style SaaS dashboard featuring authentication, role-based access, analytics, user management, data-driven interfaces, and backend APIs.
+### SaaS and Admin dashboards
 
-**Tech:** React • Next.js • Node.js • TypeScript
+I create dashboards and business applications with data visualisations and user/role functionality.
 
-[View Repository](REPOSITORY_URL)
+### API and API integrations
 
+I integrate third party services and APIs (such as payment providers) as well as current back-ends into applications.
 
-### AI-Powered Web Application
-A full-stack application demonstrating practical AI integration, including conversational workflows, structured AI responses, API integration, and a modern user experience.
+### Artificial Intelligence
 
-**Tech:** Next.js • Node.js • TypeScript • LLM APIs
+I add LLM, chat and other AI assisted services to web applications.
 
-[View Repository](REPOSITORY_URL)
+### Application improvement
 
+I investigate, improve and develop software and solve problems.
 
-### Modern E-Commerce Platform
-A full-stack e-commerce application with product discovery, filtering, cart functionality, user flows, backend APIs, and responsive interfaces.
+<hr>
 
-**Tech:** React • Next.js • Node.js • REST APIs
+## 🚀 Applications
 
-[View Repository](REPOSITORY_URL)
+### 1. Full-Stack SaaS Dashboard
+
+A production-ready SaaS dashboard with authentication, role access and data visualisations, plus user and back-end functionality.
+
+**Technology:** React, Next.js, Node.js and TypeScipt
+
+**Code repository**
+
+<hr>
+
+### 2. AI Web Application
+
+A full-stack application that demonstrates how artificial intelligence may effectively be added to applications. It has chat, structured AI responses and API and back-end integrations. Additionally it has a modern application interface.
+
+**Technology:** Next.js, Node.js, Typescript and LLM APIs
+
+**Code repository**
+
+<hr>
+
+### 3. Modern E-Commerce Application
+
+A full-stack e-commerce solution with navigation, search, cart and user functionality. In addition it has back-end APIs and a responsive interface.
+
+**Technology:** React, Next.js, Node.js and REST APIs
+
+**Code repository**
+
+<hr>
+
+<div align="left">
+
+### Building Modern Applications with Technology & Innovation
+
+</div>
